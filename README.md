@@ -10,6 +10,65 @@ This repository contains the ongoing Week 2 work for the YUVA Intern Financial M
 
 This work is being developed as part of the **YUVA Intern** programme. Week 2 focuses on **Financial Market Analysis – Data Wrangling and Processing**.
 
+## Week 1: Project Planning and Data Acquisition Plan
+
+Week 1 established the foundation for the Financial Market Analysis project before implementation began. The planning phase defined the analysis objectives, identified suitable financial data sources, selected the financial instruments and required market fields, and outlined the complete data-processing workflow.
+
+### Week 1 objectives
+
+- Define the overall scope of the Financial Market Analysis project.
+- Identify reliable sources for historical financial-market data.
+- Evaluate possible data sources such as APIs, publicly available datasets, and financial-data platforms.
+- Select NIFTY 50 and a set of NSE-listed companies for analysis.
+- Define required market fields: Date, Open, High, Low, Close, Adjusted Close, Volume, Company, and Ticker.
+- Plan the data acquisition, cleaning, transformation, validation, and analysis workflow.
+- Establish a structured project directory for raw data, processed data, source code, reports, notebooks, and visualizations.
+- Document the planned methodology before beginning the data-wrangling stage.
+
+### Planned data sources
+
+The Week 1 planning phase considered publicly available financial-data sources and APIs suitable for historical market-price data. The project ultimately uses the `yfinance` Python package for historical market-data acquisition.
+
+### Selected instruments
+
+- NIFTY 50
+- Bharti Airtel
+- HDFC Bank
+- ITC
+- Larsen & Toubro
+- Maruti Suzuki
+- NTPC
+- Reliance Industries
+- Sun Pharma
+- TCS
+- Titan Company
+
+### Planned workflow
+
+```text
+Project Planning
+       ↓
+Data Source Identification
+       ↓
+Instrument Selection
+       ↓
+Data Acquisition
+       ↓
+Initial Data Assessment
+       ↓
+Data Cleaning & Transformation
+       ↓
+Feature Engineering
+       ↓
+Outlier Detection & Flagging
+       ↓
+Data Structuring
+       ↓
+Final Validation
+       ↓
+Exploratory Analysis & Visualization
+```
+
 ## Week 2 objective
 
 Create analysis-ready financial-market datasets from the collected raw data while preserving data quality, documenting transformations, and validating the combined output.
