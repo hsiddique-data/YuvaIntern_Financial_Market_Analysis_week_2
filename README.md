@@ -182,5 +182,4 @@ Prepared as ongoing internship project work. Historical market data is obtained 
 
 BCA Student | Data Analytics Enthusiast
 
-- GitHub: [siddique-data-analytics](https://github.com/siddique-data-analytics)
 - Focus Areas: Data Analytics, Python, SQL, Excel, Power BI
